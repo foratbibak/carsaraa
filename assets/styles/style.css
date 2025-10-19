@@ -1,0 +1,461 @@
+:root {
+    --asali-color: #EC620C;
+    --navy-color: #141B34;
+    --dark-navy-color: #090E23;
+    --navy-color-2: #090E2380;
+
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Vazir;
+    overflow-x: hidden;
+}
+
+.text-asali {
+    color: var(--asali-color) !important;
+}
+
+.bg-navy {
+    background-color: var(--navy-color);
+}
+
+.bg-asali {
+    background-color: var(--asali-color);
+}
+
+.bg-dark-navy {
+    background-color: var(--dark-navy-color);
+}
+.btn-asali {
+    background: linear-gradient(#F66B15, #D0540F);
+    color: white;
+    white-space: nowrap;
+    display: inline-block;
+    margin: 0 0.5rem;
+
+    animation: bounce; 
+    animation-duration: 2s; 
+}
+
+.btn-asali:hover {
+    background: linear-gradient(#FF2B00, #FF2B00);
+    color: white;
+}
+
+/* end header */
+/* statrt nav */
+.main-nav a {
+    color: white;
+    position: relative;
+}
+
+.main-nav a:hover {
+    color: white;
+}
+
+.main-nav a:not(.btn)::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 0;
+    background-color: var(--asali-color);
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 2px;
+}
+
+.main-nav a:not(.btn):hover::after {
+    width: 100%;
+}
+
+.divider {
+    border-left: 1px dashed rgba(255, 255, 255, 0.6);
+    height: 20px;
+}
+
+/* end nav */
+/* header */
+.img-over-left {
+    left: 0;
+    z-index: -1;
+    opacity: 0.5;
+}
+
+@media (max-width: 575.98px) {
+    .img-over-left {
+        width: 300px;
+        bottom: -10px;
+    }
+}
+
+.img-over-right {
+    z-index: -1;
+    right: 0;
+    opacity: 0.5;
+}
+
+/* header */
+/* services */
+.card-service {
+    border-radius: 60px;
+    transition-duration: 0.5s;
+    height: 100%;
+    cursor: pointer;
+}
+
+.service_icon_box {
+    width: 80px;
+    height: 80px;
+    left: 0;
+    top: 0;
+}
+
+.service_icon_box span {
+    width: 70%;
+    height: 70%;
+}
+
+.service_icon_box span {
+    width: 70%;
+    height: 70%;
+    display: flex;
+    transform: rotate(-45deg);
+}
+
+.card-service:hover .service_icon_box span {
+    color: var(--asali-color) !important;
+    border-color: var(--asali-color) !important;
+}
+.custom_servic{
+    transition-duration: 1s; 
+}
+.custom_servic:hover {
+    box-shadow: 0 20px 45px -10px rgba(225, 225, 225, 0.321)
+}
+
+/* end servises */
+/* start newcars */
+.Card_list svg {
+    color: #858E96;
+}
+
+.Card_body {
+    border-radius: 50px 50px 0 50px;
+    padding-top: 70px !important;
+    border-right: 2px solid transparent;
+    transition-duration: 0.5s;
+
+}
+
+.Card_footer {
+    border-radius: 50px 0px 50px 50px;
+    border-right: 2px solid transparent;
+    transition-duration: 0.5s;
+    --navy-color-2: #090E2380;
+
+
+}
+
+.Card_icon_box {
+    width: 62px;
+    height: 62px;
+    left: 0;
+    top: 0;
+}
+
+.Card_icon_box span {
+    width: 80%;
+    height: 80%;
+    transform: rotate(-45deg);
+}
+
+.Card_new_card {
+    margin-top: 100px;
+}
+
+.Card_new_card:hover .Card_icon_box span {
+    border-color: var(--asali-color) !important;
+    color: var(--asali-color) !important;
+}
+
+.Crad_header {
+    border-right: 1px solid var(--asali-color);
+}
+
+.Card_new_card:hover .Card_body,
+.Card_new_card:hover .Card_footer {
+    border-right: 2px solid var(--asali-color);
+
+}
+
+.Card_new_card {
+    cursor: pointer;
+    transition-duration: 1s;
+    
+}
+
+.new_cars_custom{
+    transition-duration: 1s;
+
+}
+.new_cars_custom:hover{
+    box-shadow: 0 20px 45px -10px rgba(255, 255, 255, 0.521)
+
+}
+.card_body_custom:hover{
+    box-shadow: 0 20px 45px -10px rgba(255, 255, 255, 0.321)
+
+}
+.sec-top svg{
+    transition-duration: 0.5s;
+} 
+.sec-top a:hover svg{
+    margin-right:20px;
+    margin-left:10px;
+
+}
+/* end new card */
+/* start pricing */
+.pricing_box {
+    background-color: var(--navy-color-2);
+    border-radius: 40px;
+}
+
+.pricing-img-over {
+    filter: blur(10px);
+    opacity: 0.4;
+}
+
+.pricing_box::after {
+    content: '';
+    position: absolute;
+    width: 600px;
+    height: 350px;
+    right: -180px;
+    top: 60px;
+    z-index: -1;
+    background: radial-gradient(38.19% 28.33% at 50% 50%, #ED630D 0%, #733112 48.44%, #141B34 92.1%)
+        /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */
+    ;
+    transform: rotate(-33.88deg);
+    opacity: 0.7;
+}
+
+.pricing_container {
+    padding: 5px;
+    border-radius: 40px;
+    z-index: -5;
+    background: linear-gradient(150deg, transparent 80%, var(--asali-color));
+    cursor: pointer;
+    backdrop-filter: opacity(0);
+}
+
+.pricing_container:hover {
+    background: linear-gradient(-200deg, transparent 80%, var(--asali-color));
+    cursor: pointer;
+    backdrop-filter: opacity(0);
+}
+
+
+.pricing_container:hover h5 {
+    color: var(--asali-color);
+}
+
+.pricing_container:hover .pricing-img-over {
+    filter: blur(0px);
+    opacity: 0.6;
+}
+
+.pricing_container:hover .pricing_box::after {
+    opacity: 1;
+}
+
+@media (max-width: 575.98px) {
+    .pricing_box::after {
+        right: -250px;
+        top: 150px;
+    }
+
+    .pricing-img-over {
+        bottom: 60px !important;
+    }
+}
+
+/* end pricing */
+/* start brands */
+.card_brand {
+    border-radius: 25px;
+    min-width: 120px;
+    min-height: 120px;
+    max-width: 120px;
+    max-height: 120px;
+    cursor: pointer;
+    transition-duration: 0.5s;
+}
+
+.card_brand img {
+    filter: grayscale(100%) brightness(60%);
+}
+
+.card_brand:hover {
+    min-width: 140px;
+    min-height: 140px;
+    max-width: 140px;
+    max-height: 140px;
+    background: linear-gradient(180deg, #0E142C 24.44%, #542E25 89.88%);
+    border: 1px solid var(--asali-color);
+}
+
+.card_brand.active span {
+    color: white !important;
+}
+
+
+.card_brand:hover span {
+    color: white !important;
+}
+
+.card_brand:hover img {
+    color: white !important;
+    filter: grayscale(0%) brightness(100%);
+}
+
+/* width */
+.card_brands::-webkit-scrollbar {
+    height: 4px;
+}
+
+/* Track */
+.card_brands::-webkit-scrollbar-track {
+    background: var(--navy-color);
+    height: 4px;
+}
+
+/* Handle */
+.card_brands::-webkit-scrollbar-thumb {
+    background: #ffffff;
+}
+
+.brands {
+    cursor: pointer;
+}
+
+/* end brands */
+/* start feedback  */
+.member_img_box {
+    height: 80px;
+    width: 80px;
+}
+
+.member_img_box img {
+    border-color: var(--navy-color) !important;
+    top: -2px;
+    left: -2px;
+}
+
+.feedback_slider .carousel-item:hover .member_name {
+    color: var(--asali-color) !important;
+}
+
+.carousel-control_custom {
+    width: 55px;
+    height: 55px;
+}
+
+/* end feedback  */
+/* start footer  */
+.footer_img_box {
+    background: linear-gradient(transparent, var(--asali-color));
+    height: 60px;
+    width: 250px;
+    margin-top: -50px;
+
+}
+
+.footer_img_box>div {
+    top: -2px;
+}
+
+.footer_icons a:hover path {
+    fill: var(--asali-color) !important;
+}
+
+/* end footer  */
+/* start Animation */
+.nav_btn_animation.animate__flip {
+    --animate-duration: 4s;
+
+}
+
+.animate__animated.animate__flipInY {
+    --animate-duration: 3s;
+}
+
+.nav_link_animation.animate__lightSpeedInLeft {
+    --animate-duration: 2s;
+
+}
+
+.nav_link_animation2.animate__lightSpeedInLeft {
+    --animate-duration: 3s;
+
+}
+
+.nav_link_animation3.animate__lightSpeedInLeft {
+    --animate-duration: 4s;
+}
+
+.logo_anamation.animate__flipInX {
+    --animate-duration: 3s;
+}
+
+/* header animation */
+.header_span_animation.animate__zoomIn {
+    --animate-duration: 10s;
+
+}
+
+.header_p_animation.animate__lightSpeedInRight {
+    --animate-duration: 3s;
+}
+/* start sevice */
+.service_link_animation.animate__lightSpeedInLeft {
+    --animate-duration: 2s;
+
+}
+
+.service_link_animation2.animate__lightSpeedInLeft {
+    --animate-duration: 3s;
+
+}
+
+.service_link_animation3.animate__lightSpeedInLeft {
+    --animate-duration: 4s;
+}
+.service_link_animation4.animate__lightSpeedInLeft {
+    --animate-duration: 5s;
+}
+.title_animation.animate__flipInY{
+    --animate-duration: 2s;
+
+}
+.title_animation.animate2__flipInY{
+    --animate-duration: 3s;
+
+}
+.title_animation.animate3__flipInY{
+    --animate-duration: 4s;
+
+}
+.title_animation.animate4__flipInY{
+    --animate-duration: 5s;
+
+}
